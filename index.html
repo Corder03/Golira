@@ -6,10 +6,21 @@
     <title>Golira</title>
 </head>
 <style>
-    * {
-        position: relative;
-        left: 100px;
-    }
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Garante que o corpo ocupe toda a altura da tela */
+    margin: 0; /* Remove a margem padrão do body */
+}
+
+/* Apenas para a imagem */
+img {
+    width: 600px;
+    height: 700px;
+    max-width: 90%; /* Limita a largura da imagem em telas pequenas */
+    height: auto; /* Mantém a proporção da imagem */
+}
 </style>
 <body>
     <img src="golira.png" width="600px" height="700px">
